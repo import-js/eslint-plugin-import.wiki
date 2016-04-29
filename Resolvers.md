@@ -4,3 +4,4 @@
 - [Webpack](https://www.npmjs.com/package/eslint-import-resolver-webpack)
 - [jspm](https://www.npmjs.com/package/eslint-import-resolver-jspm) (contributed by @doctyper)
 - [babel-plugin-module-alias](https://www.npmjs.com/package/eslint-import-resolver-babel-module-alias)
+- [Meteor](https://www.npmjs.com/package/eslint-import-resolver-meteor) (contributed by @clayne11)
