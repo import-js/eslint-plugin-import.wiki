@@ -8,3 +8,4 @@
 - [Meteor](https://www.npmjs.com/package/eslint-import-resolver-meteor) (contributed by @clayne11)
 - [react-native](https://www.npmjs.com/package/eslint-import-resolver-react-native) (contributed by @leadinglight)
 - [jest](https://www.npmjs.com/package/eslint-import-resolver-jest) (contributed by @chmanie)
+- [typescript](https://www.npmjs.com/package/eslint-plugin-import-typescript-resolver) (contributed by @alexgorbatchev)
