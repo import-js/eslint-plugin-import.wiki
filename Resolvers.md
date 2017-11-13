@@ -9,3 +9,4 @@
 - [react-native](https://www.npmjs.com/package/eslint-import-resolver-react-native) (contributed by @leadinglight)
 - [jest](https://www.npmjs.com/package/eslint-import-resolver-jest) (contributed by @chmanie)
 - [typescript](https://www.npmjs.com/package/eslint-import-resolver-typescript) (contributed by @alexgorbatchev)
+- [lerna](https://www.npmjs.com/package/eslint-import-resolver-lerna) (contributed by @robertrossmann)
