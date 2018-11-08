@@ -11,3 +11,4 @@
 - [typescript](https://www.npmjs.com/package/eslint-import-resolver-typescript) (contributed by @alexgorbatchev)
 - [lerna](https://www.npmjs.com/package/eslint-import-resolver-lerna) (contributed by @robertrossmann)
 - [Alias](https://www.npmjs.com/package/eslint-import-resolver-alias) (contributed by @johvin)
+- [Ember](https://www.npmjs.com/package/eslint-import-resolver-ember) (contributed by @gabrielcsapo)
