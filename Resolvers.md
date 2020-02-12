@@ -4,7 +4,7 @@
 - [Webpack](https://www.npmjs.com/package/eslint-import-resolver-webpack)
 - [jspm](https://www.npmjs.com/package/eslint-import-resolver-jspm) (contributed by @doctyper)
 - [babel-plugin-module-resolver](https://www.npmjs.com/package/eslint-import-resolver-babel-module) (contributed by @tleunen)
-- [babel-root-import](https://github.com/olalonde/eslint-import-resolver-babel-root-import) (contributed by @olalonde)
+- [babel-plugin-root-import](https://www.npmjs.com/package/eslint-import-resolver-babel-plugin-root-import) (contributed by @olalonde, updated and maintained by @unconfident)
 - [Meteor](https://www.npmjs.com/package/eslint-import-resolver-meteor) (contributed by @clayne11)
 - [react-native](https://www.npmjs.com/package/eslint-import-resolver-react-native) (contributed by @leadinglight)
 - [jest](https://www.npmjs.com/package/eslint-import-resolver-jest) (contributed by @chmanie)
