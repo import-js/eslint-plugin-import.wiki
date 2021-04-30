@@ -14,3 +14,4 @@
 - [Ember](https://www.npmjs.com/package/eslint-import-resolver-ember) (contributed by @gabrielcsapo)
 - [Parcel](https://www.npmjs.com/package/eslint-import-resolver-parcel) (contributed by @abuffseagull)
 - [eslint-import-resolver-custom-alias](https://www.npmjs.com/package/eslint-import-resolver-custom-alias) (contributed by @laysent)
+- [importmap](https://www.npmjs.com/package/@jsenv/importmap-eslint-resolver) (contributed by @dmail)
