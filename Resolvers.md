@@ -15,3 +15,4 @@
 - [Parcel](https://www.npmjs.com/package/eslint-import-resolver-parcel) (contributed by @abuffseagull)
 - [eslint-import-resolver-custom-alias](https://www.npmjs.com/package/eslint-import-resolver-custom-alias) (contributed by @laysent)
 - [importmap](https://www.npmjs.com/package/@jsenv/importmap-eslint-resolver) (contributed by @dmail)
+- [helljs/eslint-import-resolver-x](https://www.npmjs.com/package/@helljs/eslint-import-resolver-x) (contributed by @romanlex)
